@@ -13,7 +13,7 @@
 </p>
 
 ## 🚀 About Me 
-Cloud-focused IT professional with over 6 years of experience in technical support engineering, now transitioning into cloud computing. Certified in AWS, Azure, and Kubernetes, with practical experience in cloud security, infrastructure deployment, and data analytics. Skilled in designing secure cloud environments, automating workflows, and supporting scalable applications. Passionate about leveraging cloud technologies to solve business challenges and drive innovation.
+Security-focused IT professional with 8+ years of experience in technical support, system troubleshooting, identity and access administration, and incident handling. Microsoft certified in SC-200, SC-100,SC-401, AZ-104, AZ-305 and MS-102 with hands-on exposure to Splunk Enterprise, Microsoft Sentinel, Azure security services, and cloud security operations. Experienced in log analysis, user access management, security monitoring, incident investigation, and operational support within enterprise environments.
 
 
 
@@ -24,27 +24,48 @@ Cloud-focused IT professional with over 6 years of experience in technical suppo
 
 - **AWS CLOUD ENGINEERING:** Completed AWS Cloud Bootcamp via CloudSec Network– Designed and deployed secure, scalable AWS cloud infrastructure using IAM, EC2, VPC, ECS, RDS, S3, CloudFront, Lambda, and monitoring tools like CloudWatch and CloudTrail.
   
-- **AZURE CLOUD SECURITY:** Completed Cloud Security virtual Internship via LGIT SMART SOLUTIONS– Simulated real-world Azure security scenarios, implemented IAM policies, monitored logs with CloudWatch and Azure Monitor, and responded to threats using SIEM tools.
+- **AZURE CLOUD SECURITY INTERN:**
+Implemented Identity and Access Management (IAM) controls in Azure environments.
+Monitored cloud activity logs using Azure Monitor and AWS CloudWatch.
+Investigated simulated security incidents and potential threats.
+Applied least-privilege access principles and security best practices.
+Participated in security monitoring and incident response exercises.
+Certifications Section
 
-- **CLOUD NETWORK SECURITY**: Designing AWS VPCs, Azure VNets, configuring firewalls, VPNs, and monitoring traffic.
-Hybrid Connectivity & Load Balancing: Implementing site-to-site VPNs, Direct Connect/ExpressRoute,and cloud load balancers
-for high availability
-  
-- **DATA ANALYTICS:** Completed a Data Analytics Bootcamp via DIgitaley Drive – Built dashboards and analyzed large datasets using Microsoft SQL, PostgreSQL, Excel, and Power BI to extract insights and support data-driven decision-making.
-  
-- **KUBERNETES** Kubernetes & Cloud Native Associate – Completed a Kubernetes certification via Andela Africa and Linux Foundation, gaining hands-on experience in container orchestration, deployment, and cloud-native architecture.
-
-- **GIRLCODE:** Completed a Systems Development online via GilCodeZA– Gained hands-on experience in web development using React.js and learned foundational Python programming through remote project-based learning.
-
-## 🌱 Currently Learning 
-
-- Advanced machine learning techniques using Scikit-learn and Python.
-- Cloud-based Data Warehousing & Analytics using Azure Synapse and AWS Redshift.
-- Infrastructure as Code (IaC) using AWS CloudFormation and Terraform.
-- CI/CD pipelines with GitHub Actions and AWS CodePipeline.
+Splunk Enterprise Lab Project
+Installed and configured Splunk Enterprise in a lab environment.
+Ingested and analyzed machine-generated log data.
+Created searches and reports to identify patterns and events.
+Explored dashboard creation and visualization capabilities.
+Investigated security event use cases aligned with SIEM operations.
+Developed familiarity with Splunk Search Processing Language (SPL) fundamentals.
 
 ## 🛠️ Technical Skillset
-
+Security Operations & SIEM
+Splunk Enterprise
+Microsoft Sentinel
+Microsoft Defender
+Incident Investigation
+Security Monitoring
+Log Analysis
+Threat Detection
+Alert Triage
+Security Operations Concepts
+Identity & Access Management
+Microsoft Entra ID (Azure AD)
+MFA Administration
+Privileged Identity Management (PIM)
+SSPR
+User Lifecycle Management
+Access Reviews
+RBAC
+Cloud & Infrastructure
+Microsoft Azure
+AWS
+Active Directory
+Windows Server
+Microsoft 365
+Exchange Online
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 #### Cloud Platforms
 <p>
