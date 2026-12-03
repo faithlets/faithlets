@@ -32,7 +32,7 @@ Applied least-privilege access principles and security best practices.
 Participated in security monitoring and incident response exercises.
 Certifications Section
 
-- **Splunk Enterprise Lab Project:**
+- **SPLUNK ENTERPRISE LAB PROJECT:**
 Installed and configured Splunk Enterprise in a lab environment.
 Ingested and analyzed machine-generated log data.
 Created searches and reports to identify patterns and events.
