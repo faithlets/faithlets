@@ -18,7 +18,7 @@ Security-focused IT professional with 8+ years of experience in technical suppor
 
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://faithlets.github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://github.com/faithlets?tab=repositories/)
       
 ## 🔭 What I Had Been Working On 
 
